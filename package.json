@@ -1,0 +1,33 @@
+{
+  "name": "@justdivecol/jdc-ui",
+  "version": "0.0.0",
+  "description": "Production-ready React UI library for JustDiveCol (ESM-only, JS, Tailwind+CSS vars, Framer Motion peer).",
+  "private": true,
+  "type": "module",
+  "sideEffects": false,
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "import": "./dist/index.js"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18",
+    "framer-motion": ">=11",
+    "tailwindcss": ">=3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/justdivecol/jdc-ui.git"
+  },
+  "bugs": {
+    "url": "https://github.com/justdivecol/jdc-ui/issues"
+  },
+  "homepage": "https://github.com/justdivecol/jdc-ui#readme"
+}
